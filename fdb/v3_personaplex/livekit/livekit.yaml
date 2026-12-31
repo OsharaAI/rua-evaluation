@@ -1,0 +1,16 @@
+# Local LiveKit server for the v3 bench (no LiveKit Cloud, nothing shared with preprod).
+# Own ports, so it can sit next to anything else on the box. start_livekit.sh runs it.
+port: 7890
+bind_addresses:
+  - 127.0.0.1
+rtc:
+  tcp_port: 7891
+  port_range_start: 51000
+  port_range_end: 51200
+  use_external_ip: false
+  node_ip: 127.0.0.1
+keys:
+  # local only, bound to 127.0.0.1; LiveKit wants secrets of 32+ characters
+  fdbv3bench: fdbv3-local-bench-secret-0123456789abcdef
+logging:
+  level: info

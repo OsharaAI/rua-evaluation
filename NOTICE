@@ -1,0 +1,9 @@
+Copyright 2026 The Authors (anonymized for review).
+
+The code we wrote for this repository is licensed under the Apache License 2.0; see LICENSE.
+
+Exception: fdb/ contains and adapts code from Full-Duplex-Bench (Lin et al.), which is licensed under
+Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0). See fdb/LICENSE. That licence, not Apache 2.0,
+applies to fdb/.
+
+BFCL (Gorilla) and AU-Harness, used for the spoken BFCL evaluation, are licensed under Apache 2.0.

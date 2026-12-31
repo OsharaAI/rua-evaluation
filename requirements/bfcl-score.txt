@@ -1,0 +1,4 @@
+# BFCL official AST checker, installed into bfcl/.venv-score with --no-deps:
+#   python -m venv bfcl/.venv-score
+#   bfcl/.venv-score/bin/pip install --no-deps bfcl-eval==2026.3.23
+bfcl-eval==2026.3.23
